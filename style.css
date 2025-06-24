@@ -1,0 +1,150 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+    font-family: Outfit, sans-serif;
+}
+
+header {
+    background: #ab18a4;
+background: linear-gradient(0deg,rgba(171, 24, 164, 1) 0%, rgba(48, 16, 36, 1) 100%);
+    padding: 4em;
+    margin-bottom: 4em;
+
+}
+
+h1 {
+    font-family: Titan One, sans-serif ;
+    color: white;
+    font-size: 3.5em;
+    text-shadow:
+        -0.05em -0.05em 0 black,
+        0.05em -0.05em 0 black,
+        -0.05em  0.05em 0 black,
+        0.05em  0.05em 0 black;
+     text-align: center;
+}
+
+h2 {
+    font-size: 2.5em;
+    text-align: center;
+    padding-bottom: 1em;
+}
+
+p {
+    font-size: 1.5em;
+    text-align: center;
+    padding-bottom: 1em;
+}
+
+#nbreAdeviner {
+    background-color: black;
+    color: purple;
+    width :30%;
+    height: auto;
+    border-radius: 1em;
+    margin-bottom: 1em;
+    font-size: 3.5em;
+    padding: 0.5em;
+}
+
+#boites {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+img {
+    height: 10em;
+    width: auto;
+    
+}
+
+#zoneJeu {
+    background: #693030;
+    background: linear-gradient(0deg, rgba(105, 48, 48, 1) 0%, rgba(171, 24, 164, 1) 100%);
+    padding: 3em 3em 3em 3em;
+    margin-bottom: 1em;
+    border-radius: 1.5em;
+    grid-area: 1/2/4/3;
+    
+}
+
+#cplus {
+    display: flex; 
+    justify-content: center;
+    grid-area: 2/1/3/2;
+}
+
+#cplus .nbreTape {
+    grid-area : 1/1/2/2;
+}
+
+#cmoins {
+    display: flex;
+    justify-content: center;
+    grid-area:2/3/3/4;
+}
+
+#cmoins .nbreTape {
+    grid-area : 1/3/2/4;
+}
+
+.hidden {
+    display: none;
+}
+
+.nbreTape {
+    font-family: Titan One, sans-serif ;
+    color: white;
+     text-shadow:
+        -0.05em -0.05em 0 black,
+        0.05em -0.05em 0 black,
+        -0.05em  0.05em 0 black,
+        0.05em  0.05em 0 black;
+    font-size: 4em;
+
+}
+
+main {
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+    grid-template-rows: 10em 10em 10em;
+    gap : 1em;
+}
+
+#zoneReponse {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+    width :30%;
+    height: auto;
+    border-radius: 1em;
+    margin-bottom: 1em;
+    font-size: 3.5em;
+    padding: 0.5em;
+}
+
+button {
+    background-color: whitesmoke;
+    width: 30%;
+    height: 3em;
+    border-radius: 4em;
+
+}
+
+button:hover {
+    transform: scale(1.1);
+    background-color: #b189af;
+    font-weight: bolder;
+    text-shadow: none;
+}
+

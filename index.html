@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Titan+One&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="main.js" defer></script>
+
+    <title>Plus ou moins</title>
+</head>
+<body>
+    <header>
+        <h1>Jeu du "plus ou moins"</h1>
+    </header>
+
+    <main>
+        <div id="zoneJeu">
+                <h2>Devine le bon nombre</h2>
+            <p class="texte" >A toi de trouver le bon nombre (compris entre 0 et 100).</p>
+            <div id="zoneReponse">
+               <div id="boites">
+                <input id = "userNumber" type="text" name="zoneReponse">
+                <div>
+                    <p class=nbreTape></p>
+                </div>
+                <div id="bravo" class="hidden">
+                     <img id="gifbravo"  src="bravo.gif" alt="gif de fin de jeu">
+                 </div>
+                <p id="nbreAdeviner">???</p>
+                </div>
+                <p id="malin" class="hidden">On a dit entre 0 et 100 gros malin !</p>
+                <button id="btnValidation">Valider</button>
+            </div>
+        </div>
+        <div id="cplus">
+            <img id="plus" class="hidden" src="cplus.gif" alt="gif qui montre un pouce en l'air">
+        </div>
+        <div id="cmoins">
+            <img id="moins" class="hidden" src="cmoins.gif" alt="gif qui montre en pouce en bas">
+        </div>
+
+    </main>
+
+</body>
+</html>
