@@ -4,14 +4,13 @@ function getRandomInt(max) {
 
 let nbrSecret = getRandomInt(101)
 
-
+// créer des fonctions et les appeler
 
 function findNumber() {
 
 
 let userNumberText = document.getElementById("userNumber")
 let btnValidation = document.getElementById("btnValidation")
-  nbrSecret = getRandomInt(101)
   console.log(nbrSecret)
 
   
@@ -89,6 +88,7 @@ let affichageNbre = document.getElementById("nbreAdeviner")
 affichageNbre.textContent = nbrSecret
 
 setTimeout(() => {
+  // Synthétiser sur css
   btnValidation.textContent = "↻ Rejouer ? 😁"
   btnValidation.style.backgroundColor = "#520b48"
   btnValidation.style.color = "white"
